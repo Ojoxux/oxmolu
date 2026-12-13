@@ -1,0 +1,13 @@
+# oxmolu configuration
+
+[format]
+indent_width = 2
+max_line_length = 100
+sort_imports = true
+group_imports = true
+trim_trailing_whitespace = true
+ensure_final_newline = true
+max_blank_lines = 2
+
+[lint]
+disabled_rules = []

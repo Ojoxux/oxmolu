@@ -1,0 +1,14 @@
+[package]
+name = "oxmolu"
+version = "0.3.1"
+edition = "2021"
+description = "A fast, zero-dependency Haskell linter, auto-fixer, and layout-aware formatter written in Rust"
+license = "MIT"
+
+[lib]
+name = "oxmolu"
+path = "src/lib.rs"
+
+[[bin]]
+name = "oxmolu"
+path = "src/main.rs"
